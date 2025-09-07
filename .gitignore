@@ -1,0 +1,39 @@
+# Logs et fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Fichiers de captures réseau volumineux (garder seulement les exemples)
+*.pcap
+*.pcapng
+!examples/*.pcap
+!examples/*.pcapng
+
+# Fichiers système
+*.swp
+*.swo
+*~
+
+# Dossiers de cache
+.cache/
+__pycache__/
+
+# Fichiers de configuration personnels
+*.local
+config.local.*
+
+# Backup files
+*.bak
+*.backup
+
+# Fichiers sensibles (ne pas committer d'infos réelles)
+*password*
+*credential*
+*secret*
+*private*
+
+# Mais garder les exemples de démonstration
+!*example*
+!*demo*
+!*sample*
